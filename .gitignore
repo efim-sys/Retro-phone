@@ -1,0 +1,26 @@
+# Editor settings
+/.vscode/
+/firmware/.vscode/
+**/.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*.bak
+*.tmp
+*.swp
+*.swo
+*~
+
+# Local tooling output
+/tmp/
+
+# FreeCAD backup files
+*.FCStd1
+*.FCBak
+
+todo.md

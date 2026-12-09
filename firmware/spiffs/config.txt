@@ -1,0 +1,17 @@
+# Device behavior configuration
+# Format: key = value
+# Lines starting with '#' are comments. '#' after whitespace starts an inline comment.
+# Unknown keys and invalid values are logged and ignored; compiled-in defaults stay.
+
+config_version     = 1
+
+# Standby indicator (handset down). Options: none, breathe_forever, rainbow_run
+standby_effect     = breathe_forever
+standby_color      = f212ff
+standby_speed      = 0.025
+standby_brightness = 20
+
+# Audio
+default_volume     = 85
+mic_gain           = 18
+ring_volume        = 85

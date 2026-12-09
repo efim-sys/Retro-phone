@@ -1,0 +1,30 @@
+# Normalize source and documentation files across Windows and Linux.
+* text=auto
+
+*.c       text eol=lf
+*.h       text eol=lf
+*.js      text eol=lf
+*.json    text eol=lf
+*.md      text eol=lf
+*.html    text eol=lf
+*.css     text eol=lf
+*.csv     text eol=lf
+*.txt     text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.cmake   text eol=lf
+CMakeLists.txt text eol=lf
+
+# Design, media, and generated artifacts are binary.
+*.step binary
+*.FCStd binary
+*.stp  binary
+*.pdf  binary
+*.wav  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.3mf  binary
+*.stl  binary
+*.bin  binary
+*.elf  binary

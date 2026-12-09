@@ -1,0 +1,27 @@
+idf_component_register(
+    SRCS 
+        "main.c"
+        "comms/wifi.c"
+        "comms/wifi_config.c"
+        "comms/udp.c"
+        "hw/peripheral.c"
+        "hw/as5600.c"
+        "hw/codec.c"
+        "encoder/encoder.c"
+        "effects/effects.c"
+        "effects/sfx.c"
+        "protocol/protocol.c"
+        "state_machine/state_machine.c"
+        "call/call.c"
+        "config/config.c"
+
+    INCLUDE_DIRS 
+        "."
+        "comms"
+        "hw"
+        "encoder"
+        "effects"
+        "protocol"
+        "state_machine"
+        "call"
+        "config")
